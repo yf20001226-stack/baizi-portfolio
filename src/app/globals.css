@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+:root {
+  --color-red: #FF6B6B;
+  --color-yellow: #FFE66D;
+  --color-cyan: #4ECDC4;
+  --color-purple: #A78BFA;
+  --color-dark: #1A1A1A;
+  --color-white: #FFFFFF;
+}
+
+/* Maximalism Card Styles */
+.maximalism-card {
+  background: white;
+  border: 3px solid var(--color-dark);
+  border-radius: 16px;
+  box-shadow: 8px 8px 0 var(--color-red), -4px -4px 0 var(--color-cyan);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.maximalism-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 12px 12px 0 var(--color-red), -6px -6px 0 var(--color-cyan);
+}
+
+/* Maximalism Button */
+.maximalism-btn {
+  background: var(--color-cyan);
+  border: 3px solid var(--color-dark);
+  border-radius: 12px;
+  box-shadow: 4px 4px 0 var(--color-dark);
+  transition: all 0.15s ease;
+  font-weight: bold;
+}
+
+.maximalism-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--color-dark);
+}
+
+.maximalism-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--color-dark);
+}
+
+/* Maximalism Tag */
+.maximalism-tag {
+  background: var(--color-yellow);
+  border: 2px solid var(--color-dark);
+  border-radius: 8px;
+  padding: 2px 8px;
+  font-weight: bold;
+  font-size: 0.75rem;
+}
+
+/* Rainbow gradient bar */
+.rainbow-bar {
+  height: 8px;
+  background: linear-gradient(90deg, var(--color-red), var(--color-yellow), var(--color-cyan), var(--color-purple));
+  border-bottom: 3px solid var(--color-dark);
+}
+
+/* Decorative star */
+.star-decoration::before {
+  content: "✦";
+  position: absolute;
+  font-size: 1.5rem;
+  color: var(--color-purple);
+}
+
+/* Maximalism section divider */
+.maximalism-divider {
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-red), var(--color-yellow), var(--color-cyan), var(--color-purple), var(--color-red));
+  border-radius: 2px;
+}
